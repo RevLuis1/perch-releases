@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Perch 1.0, the first release.</p><ul><li>Your people in the menu bar: click a face to open, press firmly to talk, drop a file to send</li><li>Notes, checklists, reactions and replies</li><li>Voice notes with live captions, transcripts and short summaries</li><li>Screen recordings with your camera in a bubble</li><li>Old drops clear automatically, unless you keep them</li><li>Everything travels through iCloud. There&#x27;s no Perch server.</li></ul>]]></description>
-      <enclosure url="https://github.com/RevLuis1/perch-releases/releases/download/v1.0/Perch.dmg" type="application/octet-stream" sparkle:edSignature="L/eGLlCuaGGyHvG1Law2iQ3TkLyWMg1wSHN7wMXxeI4Y+d2MNnIZILs6AZXozWdeU/sUwEgALs8wa4SwW1JzBw==" length="2580891" />
+      <enclosure url="https://github.com/RevLuis1/perch-releases/releases/download/v1.0/Perch.dmg" type="application/octet-stream" sparkle:edSignature="nDZe/n5iJPAdY0C8h8lB6FnJQ3pUaM9Gyy9QFMdGGs32r4kj8/YP+UvSQY31cfG54ULQWRpUmvX6t+SdcskOCA==" length="2576100" />
     </item>
   </channel>
 </rss>
